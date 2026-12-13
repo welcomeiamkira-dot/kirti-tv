@@ -87,7 +87,7 @@ let cur=0,timer,raf,slide=0;
 $('remote').innerHTML='<button id="prev" aria-label="Previous channel">◀</button>'+C.map((c,i)=>`<button data-c="${i}" aria-label="Channel ${i}: ${c.n}">${i}</button>`).join('')+'<button id="next" aria-label="Next channel">▶</button><button id="ib">INFO</button>';
 function card(i){
  if(i===0)return `<div class="card"><p>You are watching</p><div class="big">KIRTI TV</div><p><b>Independent Creative Designer | Social Media &amp; Visual Content</b></p><p>I’m Kirti, a designer in Delhi and a BA English (Honours) student. I start with the words and the idea, then build the layout around them, using Canva and AI tools.</p><p>Skills: posters and ads, carousels, thumbnails, presentations, campaigns, typography, visual research.</p><p>Every channel is a self-initiated concept for a fictional brand. None of it is client work.</p><button data-c="1">Start watching ▶</button></div>`;
- return `<div class="card"><div class="big">STAY TUNED</div><p>I’m looking for junior graphic, social media and creative design work.</p><p><b>Email:</b> [add your email]<br><b>Phone / WhatsApp:</b> [add your number]<br><b>LinkedIn / Instagram:</b> [add your link]<br><b>Delhi, India</b> · remote and hybrid</p><button data-c="1">Watch again ↻</button></div>`;
+ return `<div class="card"><div class="big">STAY TUNED</div><p>I’m looking for junior graphic, social media and creative design work.</p><p><b>Delhi, India</b> · remote and hybrid</p><button data-c="1">Watch again ↻</button></div>`;
 }
 function img(c,x){return `<img src="${I[x]}" alt="${c.n}: ${c.k}" class="${c.cls}" tabindex="0">`}
 function draw(){
